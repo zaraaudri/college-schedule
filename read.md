@@ -1,0 +1,3 @@
+This is a simple ReactJS web app that lets users build a college class schedule by selecting a course, day, and time. Users can add classes to their schedule, view them in a clean table format, and delete classes if needed. They can also save their schedule as a draft using local storage.
+
+I used AI assistance to help with structuring some of the arrays and formatting the layout to make the UI more clean and professional.

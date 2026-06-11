@@ -1,0 +1,46 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffcfe9;
+}
+
+/* Make the whole app feel cleaner and centered */
+.container {
+  max-width: 1100px;
+}
+
+/* Headings */
+h1, h2, h3, h4, p {
+  color: #f54b97;
+  font-weight: 600;
+}
+
+/* Card styling like SaaS apps */
+.card {
+  border-radius: 16px;
+}
+.card-body {
+  background: rgb(243, 241, 242);
+}
+.btn{
+background: rgb(227, 9, 162);
+}
+/* Table styling */
+table {
+  background: rgb(232, 207, 220);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+button {
+  border-radius: 8px !important;
+}
+
+/* Alert spacing cleanup */
+.alert {
+  border-radius: 10px;
+}
+.card{
+  color: #b44a7a;
+  font-weight: 600;
+}
