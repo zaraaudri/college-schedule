@@ -15,7 +15,6 @@ function App() {
   const [schedule, setSchedule] = useState<Course[]>([]);
   const [draft, setDraft] = useState<Course[]>([]);
 
-  // Load draft on page load
   useEffect(() => {
     const saved = localStorage.getItem("draftSchedule");
     if (saved) {
